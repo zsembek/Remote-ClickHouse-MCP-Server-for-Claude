@@ -1,0 +1,7 @@
+mcp>=1.9.0
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+clickhouse-connect>=0.8.0
+PyJWT>=2.9.0
+pydantic-settings>=2.6.0
+python-multipart>=0.0.12

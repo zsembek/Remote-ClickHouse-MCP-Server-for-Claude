@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "ch-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "${CH_MCP_SERVER_URL}/mcp"
+      ]
+    }
+  }
+}

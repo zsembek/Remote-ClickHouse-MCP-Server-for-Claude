@@ -1,0 +1,10 @@
+{
+  "name": "ch-mcp",
+  "version": "0.1.0",
+  "description": "ClickHouse MCP server with OAuth 2.1 PKCE authorization for read-only database access",
+  "author": {
+    "name": "RG Brands Kazakhstan"
+  },
+  "keywords": ["clickhouse", "database", "sql", "mcp", "oauth", "analytics"],
+  "mcpServers": "./.mcp.json"
+}

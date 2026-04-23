@@ -1,0 +1,13 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+*.plugin
+.claude/
+server/certs/
+server/certbot/
+server/certbot.d/
+*.egg-info/
+dist/
+build/
